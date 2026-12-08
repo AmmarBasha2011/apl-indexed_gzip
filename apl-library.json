@@ -1,0 +1,20 @@
+{
+  "name": "indexed_gzip",
+  "package": "indexed_gzip",
+  "version": "1.0.0",
+  "title": "مكتبة indexed_gzip — مكتبة indexed_gzip للغة APL للغة APL",
+  "description": "مكتبة indexed_gzip للغة APL. كلمات عربية للغة APL تلف حزمة indexed_gzip.",
+  "entry": "indexed_gzip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "indexed_gzip"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "indexed_gzip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-indexed_gzip"
+}
