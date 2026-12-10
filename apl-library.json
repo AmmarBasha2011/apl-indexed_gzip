@@ -3,7 +3,7 @@
  "package": "indexed_gzip",
  "version": "1.0.0",
  "title": "مكتبة indexed_gzip للغة APL",
- "description": "مكتبة indexed_gzip للغة APL. كلمات عربية للغة APL تلف حزمة indexed_gzip.",
+ "description": "وصول عشوائي سريع إلى ملفات gzip بأسماء عربية: مخزن القراءة وأخطاء الضغط.",
  "entry": "indexed_gzip_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
